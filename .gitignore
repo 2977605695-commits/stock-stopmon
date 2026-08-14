@@ -1,0 +1,11 @@
+# 个人数据（持仓/状态/K线）——绝不入库
+positions.json
+meta.json
+stocks/
+error.log
+error.old.log
+
+# 构建产物与缓存
+__pycache__/
+build/
+dist/
